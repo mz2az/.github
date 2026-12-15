@@ -6,7 +6,7 @@
 
 K-드라마·영화 촬영지를 찾고, 여행 코스를 짜고, 여행 중 길을 안내받는 앱
 
-[모노레포](https://github.com/mz2az/SceneTrip) · [소개 페이지](https://github.com/mz2az/scenetrip-landing)
+[Repository](https://github.com/mz2az/SceneTrip)
 
 </div>
 
