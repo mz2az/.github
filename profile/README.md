@@ -36,9 +36,10 @@ iOS 앱과 웹앱으로 서비스했고, 한국어·영어·일본어·중국어
 
 ## 주요 화면
 
-| 코스 계획 | 내 코스 | AI 여행 가이드 | 길찾기 | 마이페이지 |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="images/screen-planner.jpg" width="160"> | <img src="images/screen-courses.jpg" width="160"> | <img src="images/screen-guide.jpg" width="160"> | <img src="images/screen-navigation.jpg" width="160"> | <img src="images/screen-mypage.jpg" width="160"> |
+| 작품으로 찾기 | 도시로 여행 짜기 | 내 지도 | 코스 편집 |
+| :---: | :---: | :---: | :---: |
+| <img src="images/screen-search.jpg" width="200"> | <img src="images/screen-city.jpg" width="200"> | <img src="images/screen-mymap.jpg" width="200"> | <img src="images/screen-course.jpg" width="200"> |
+| 작품의 촬영지를 지도와 목록으로 | 지도에 보이는 도시의 촬영지로 여행 시작 | 담은 장소와 주변 음식점·카페·숙소 | 날짜별 순서, 경로 최적화, 핀 추가 |
 
 ## 기능
 
